@@ -60,7 +60,7 @@
     </div>
 
     <!-- Statistics Cards -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 mb-8 mt-8">\n
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 mb-8 mt-8">
         <!-- Total Buku -->
         <div class="bg-white rounded-lg shadow-md p-6">
             <div class="flex items-center justify-between">
